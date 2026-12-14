@@ -1,0 +1,122 @@
+.main{
+    height: 800px;
+    background-image: url(../img/bg-main.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.logo{
+    height: 100px;
+    width: 150px;
+    background-image: url(../img/logo-rns1.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hdg{
+    font-size: 70px;
+    padding-top: 150px;
+    font-weight: bolder;
+}
+.txt{
+    color: rgb(43, 106, 43);
+}
+.btn{
+    background-image: linear-gradient(yellowgreen,rgb(43, 106, 43));
+    color: yellowgreen !important;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+}
+.btn:hover{
+    background-image: linear-gradient(rgb(43, 106, 43),yellowgreen);
+    left: 50px;
+    color: rgb(43, 106, 43) !important;
+}
+.sec-main{
+    margin-top: -200px !important;
+    border-radius: 30px !important;
+}
+.gr{
+    height: 350px !important;
+    background-color: rgb(43, 106, 43);
+    border-radius: 50px !important;
+}
+.pr{
+    height: 350px !important;
+    background-color: yellowgreen;
+    border-radius: 50px !important;
+}
+.ba{
+    height: 350px !important;
+    background-color: black;
+    border-radius: 50px !important;
+}
+.con1{
+    height: 60px;
+    background-image: url(../img/icon-customer-2.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.con2{
+    height: 60px;
+    background-image: url(../img/icon-team.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.con3{
+    height: 60px;
+    background-image: url(../img/icon-customer.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.brod{
+    border: 50px !important;
+}
+li{
+    display: list-item;
+    unicode-bidi: isolate;
+}
+.head{
+    height: 600px;
+    margin-top: 200px !important;
+}
+.headpic{
+    height: 600px;
+    background-image: url(../img/home-img1.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.headtxt{
+    margin-top: -50px !important;
+}
+.pic1{
+    height: 300px;
+    background-image: url(../img/job-nursing2-1.webp);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pic2{
+    height: 300px;
+    background-image: url(../img/job-cna2-1.webp);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pic3{
+    height: 300px;
+    background-image: url(../img/job-lab-tech2-1.webp);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.txthead{
+    background-color: rgb(43, 106, 43);
+    color: white;
+    padding: 50px 0px;
+}
